@@ -57,7 +57,7 @@ export default function AboutMe() {
                 <div className="flex justify-center lg:justify-end">
                     <div className="relative w-full max-w-[16rem] sm:max-w-[20rem] aspect-square rounded-2xl overflow-hidden shadow-xl border border-white/10">
                         <Image
-                            src="/me.png"
+                            src="/daffa.jpeg"
                             alt="Portrait of Daffa, a web developer specializing in modern web technologies"
                             fill
                             sizes="(max-width: 640px) 100vw, 320px"

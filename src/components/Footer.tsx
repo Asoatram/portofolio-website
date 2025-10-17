@@ -15,7 +15,7 @@ const Footer = () => {
                         GitHub
                     </a>
                     <a
-                        href="www.linkedin.com/in/muhamad-daffa-azfa-rabbani-07274424b"
+                        href="https://www.linkedin.com/in/muhamad-daffa-azfa-rabbani-07274424b"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors"

@@ -33,7 +33,7 @@ export default function ContactMe() {
                 >
                     Contact Me
                 </motion.h2>
-                <div className="max-w-lg mx-auto bg-gray-900/60 backdrop-blur-md rounded-xl p-6 shadow-lg border border-gray-800">
+                <div className="max-w-lg mx-auto bg-gray-900/60 backdrop-blur-md rounded-xl p-6 mb-6 shadow-lg border border-gray-800">
                     <form className="space-y-5" onSubmit={handleSubmit}>
                         <div>
                             <label htmlFor="name" className="block text-sm font-medium text-gray-300 mb-1">
